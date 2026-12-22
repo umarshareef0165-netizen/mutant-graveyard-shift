@@ -1,0 +1,25 @@
+{
+ "name": "mutant-graveyard-shift",
+ "version": "0.1.0",
+ "type": "module",
+ "private": true,
+ "scripts": {
+  "test": "node --test 'test/*.test.mjs' 'target/*.test.mjs'",
+  "smoke": "node src/runner.mjs --run-dir runs/smoke-local",
+  "verify": "node src/runner.mjs --verify",
+  "scout": "node src/runner.mjs --scout-only",
+  "baseline": "node src/runner.mjs --run-dir runs/baseline-local",
+  "crew-test": "node --test test/crew.test.mjs",
+  "omega-validate": "omega validate --spec omega.agent.json"
+ },
+ "license": "MIT",
+ "engines": {
+  "node": ">=22.18.0"
+ },
+ "dependencies": {
+  "@future-agi/omega": "1.9.0",
+  "@future-agi/omega-core": "1.9.0",
+  "@future-agi/omega-sdk": "1.9.0",
+  "@future-agi/omega-memory": "1.9.0"
+ }
+}
